@@ -1,0 +1,146 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Happy Anniversary Patiyo</title>
+    <link rel="stylesheet" href="style.css">
+    <link
+        href="https://fonts.googleapis.com/css2?family=Dancing+Script:wght@700&family=Fira+Code:wght@300;400;500;700&family=Inter:wght@300;400;600&display=swap"
+        rel="stylesheet">
+</head>
+
+<body>
+
+    <!-- Persistent Mentions -->
+    <div class="mentions">
+        @dimpo.loves.giraffe<br>
+        @giraffe.loves.dimpo
+    </div>
+
+    <!-- Background Rain Canvas -->
+    <canvas id="matrix-canvas" style="display: none;"></canvas>
+
+    <!-- Screen 1: Boot Sequence -->
+    <div id="boot-screen" class="screen active">
+        <div class="terminal">
+            <div id="boot-text"></div>
+            <div class="cursor"></div>
+        </div>
+        <button id="skip-btn" class="hidden">Access System</button>
+    </div>
+
+    <!-- Screen 2: The Letter -->
+    <div id="letter-screen" class="screen">
+        <div class="letter-container">
+            <h1 class="glitch-text" data-text="A Note For My Patiyo">A Note For My Patiyo</h1>
+            <div class="letter-content">
+                <p>Mage patiyo now its one year for us one fight can never break our spark patiyo , everything depends
+                    on what we feel and what we think patiyo</p>
+                <p>But before fighting think again do i have to fight or just to talk . If we are together no one can
+                    come even close to us mage patiyo.</p>
+                <p>Today is april 23 (2026), Just think about the day we met and the day we start to love officially .
+                    We faced every single problem successfully patiyo. (man thama ithin yanna dunnatte) however we smile
+                    we fight we fix we stay nothing much .</p>
+                <p>Plz dont think about a breakup pana , We are the happiest couple patiyo i love you so much mage pana
+                    adaren imu , we are together for one year and forever to go... i love you so much mage pana</p>
+            </div>
+            <button id="next-to-note" class="pro-btn">Continue</button>
+        </div>
+    </div>
+
+    <!-- Screen 2.5: Another Note -->
+    <div id="note-screen" class="screen">
+        <div class="letter-container">
+            <h1 class="glitch-text" data-text="Just For You">Just For You</h1>
+            <div class="letter-content">
+                <!-- Removed placeholder text as requested -->
+            </div>
+            <div class="button-group">
+                <button id="go-to-shoot" class="pro-btn">Our Shoot</button>
+                <button id="next-to-countdown" class="pro-btn">See The Magic</button>
+            </div>
+        </div>
+    </div>
+
+    <!-- Screen 2.6: Photo Gallery -->
+    <div id="gallery-screen" class="screen">
+        <div class="gallery-container">
+            <h1 class="glitch-text" data-text="Our Memories">Our Memories</h1>
+            <div class="photo-grid">
+                <div class="photo-item"><img src="1.jpeg" alt="Memory 1"
+                        onerror="this.src='data:image/svg+xml;utf8,<svg xmlns=\'http://www.w3.org/2000/svg\' width=\'100\' height=\'100\'><rect width=\'100\' height=\'100\' fill=\'%23333\'/><text x=\'50\' y=\'50\' fill=\'%23ff66b2\' font-family=\'sans-serif\' font-size=\'30\' text-anchor=\'middle\' alignment-baseline=\'middle\'>1</text></svg>'">
+                </div>
+                <div class="photo-item"><img src="2.jpeg" alt="Memory 2"
+                        onerror="this.src='data:image/svg+xml;utf8,<svg xmlns=\'http://www.w3.org/2000/svg\' width=\'100\' height=\'100\'><rect width=\'100\' height=\'100\' fill=\'%23333\'/><text x=\'50\' y=\'50\' fill=\'%23ff66b2\' font-family=\'sans-serif\' font-size=\'30\' text-anchor=\'middle\' alignment-baseline=\'middle\'>2</text></svg>'">
+                </div>
+                <div class="photo-item"><img src="3.jpeg" alt="Memory 3"
+                        onerror="this.src='data:image/svg+xml;utf8,<svg xmlns=\'http://www.w3.org/2000/svg\' width=\'100\' height=\'100\'><rect width=\'100\' height=\'100\' fill=\'%23333\'/><text x=\'50\' y=\'50\' fill=\'%23ff66b2\' font-family=\'sans-serif\' font-size=\'30\' text-anchor=\'middle\' alignment-baseline=\'middle\'>3</text></svg>'">
+                </div>
+                <div class="photo-item"><img src="4.jpeg" alt="Memory 4"
+                        onerror="this.src='data:image/svg+xml;utf8,<svg xmlns=\'http://www.w3.org/2000/svg\' width=\'100\' height=\'100\'><rect width=\'100\' height=\'100\' fill=\'%23333\'/><text x=\'50\' y=\'50\' fill=\'%23ff66b2\' font-family=\'sans-serif\' font-size=\'30\' text-anchor=\'middle\' alignment-baseline=\'middle\'>4</text></svg>'">
+                </div>
+                <div class="photo-item"><img src="5.jpeg" alt="Memory 5"
+                        onerror="this.src='data:image/svg+xml;utf8,<svg xmlns=\'http://www.w3.org/2000/svg\' width=\'100\' height=\'100\'><rect width=\'100\' height=\'100\' fill=\'%23333\'/><text x=\'50\' y=\'50\' fill=\'%23ff66b2\' font-family=\'sans-serif\' font-size=\'30\' text-anchor=\'middle\' alignment-baseline=\'middle\'>5</text></svg>'">
+                </div>
+                <div class="photo-item"><img src="6.jpeg" alt="Memory 6"
+                        onerror="this.src='data:image/svg+xml;utf8,<svg xmlns=\'http://www.w3.org/2000/svg\' width=\'100\' height=\'100\'><rect width=\'100\' height=\'100\' fill=\'%23333\'/><text x=\'50\' y=\'50\' fill=\'%23ff66b2\' font-family=\'sans-serif\' font-size=\'30\' text-anchor=\'middle\' alignment-baseline=\'middle\'>6</text></svg>'">
+                </div>
+                <div class="photo-item"><img src="7.jpeg" alt="Memory 7"
+                        onerror="this.src='data:image/svg+xml;utf8,<svg xmlns=\'http://www.w3.org/2000/svg\' width=\'100\' height=\'100\'><rect width=\'100\' height=\'100\' fill=\'%23333\'/><text x=\'50\' y=\'50\' fill=\'%23ff66b2\' font-family=\'sans-serif\' font-size=\'30\' text-anchor=\'middle\' alignment-baseline=\'middle\'>7</text></svg>'">
+                </div>
+                <div class="photo-item"><img src="8.jpeg" alt="Memory 8"
+                        onerror="this.src='data:image/svg+xml;utf8,<svg xmlns=\'http://www.w3.org/2000/svg\' width=\'100\' height=\'100\'><rect width=\'100\' height=\'100\' fill=\'%23333\'/><text x=\'50\' y=\'50\' fill=\'%23ff66b2\' font-family=\'sans-serif\' font-size=\'30\' text-anchor=\'middle\' alignment-baseline=\'middle\'>8</text></svg>'">
+                </div>
+                <div class="photo-item"><img src="9.jpeg" alt="Memory 9"
+                        onerror="this.src='data:image/svg+xml;utf8,<svg xmlns=\'http://www.w3.org/2000/svg\' width=\'100\' height=\'100\'><rect width=\'100\' height=\'100\' fill=\'%23333\'/><text x=\'50\' y=\'50\' fill=\'%23ff66b2\' font-family=\'sans-serif\' font-size=\'30\' text-anchor=\'middle\' alignment-baseline=\'middle\'>9</text></svg>'">
+                </div>
+            </div>
+            <button id="back-from-shoot" class="pro-btn">Back</button>
+        </div>
+    </div>
+
+    <!-- Screen 2.75: Cute Countdown -->
+    <div id="countdown-screen" class="screen">
+        <div class="cute-container">
+            <h1 class="princess-title">Our Magical Journey</h1>
+            <div class="countdown-wrapper">
+                <div class="time-box">
+                    <span id="cd-years">0</span>
+                    <label>Years</label>
+                </div>
+                <div class="time-box">
+                    <span id="cd-days">0</span>
+                    <label>Days</label>
+                </div>
+                <div class="time-box">
+                    <span id="cd-hours">0</span>
+                    <label>Hours</label>
+                </div>
+                <div class="time-box">
+                    <span id="cd-minutes">0</span>
+                    <label>Minutes</label>
+                </div>
+                <div class="time-box">
+                    <span id="cd-seconds">0</span>
+                    <label>Seconds</label>
+                </div>
+            </div>
+            <p class="cute-subtitle">Of loving you endlessly...</p>
+            <button id="next-to-final" class="cute-btn">One Last Thing</button>
+        </div>
+    </div>
+
+    <!-- Screen 3: Final Rain Screen -->
+    <div id="rain-screen" class="screen">
+        <div class="rain-overlay">
+            <h2 class="neon-text">Happy 1 Year For Us Patiyo</h2>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+    <script src="rain.js"></script>
+</body>
+
+</html>
